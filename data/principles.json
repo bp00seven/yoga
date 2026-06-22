@@ -1,0 +1,94 @@
+{
+  "concepts": [
+    {
+      "id": "chitta",
+      "name": "Chitta",
+      "transliteration": "citta",
+      "definition": "The mind-stuff — the field of consciousness that includes memory, perception, and all mental activity. Chitta is not the true Self (Purusha) but the instrument through which experience appears.",
+      "sutraRefs": ["1.2", "1.4", "1.30"],
+      "modernApplication": "Think of chitta as the screen on which thoughts, emotions, and sensations play. Yoga doesn't ask you to destroy the mind but to understand its movements so you aren't constantly identified with every passing wave.",
+      "quotes": ["Yoga is the restraint of the modifications of the mind-stuff. — 1.2"]
+    },
+    {
+      "id": "vritti",
+      "name": "Vritti",
+      "transliteration": "vṛtti",
+      "definition": "Mental modifications or fluctuations — the ripples on the surface of consciousness. All thoughts, emotions, memories, and even sleep are vrittis.",
+      "sutraRefs": ["1.2", "1.5", "1.6"],
+      "modernApplication": "Notice how your mood shifts with each new thought. Naming vrittis — 'this is memory,' 'this is imagination' — creates space between you and the mental activity.",
+      "quotes": ["The mental modifications are fivefold. — 1.5"]
+    },
+    {
+      "id": "abhyasa-vairagya",
+      "name": "Abhyasa & Vairagya",
+      "transliteration": "abhyāsa & vairāgya",
+      "definition": "The twin pillars of yoga practice. Abhyasa is sustained, earnest effort toward stillness. Vairagya is non-attachment — freedom from craving for sensory and mental objects.",
+      "sutraRefs": ["1.12", "1.13", "1.14", "1.15", "1.16"],
+      "modernApplication": "Show up to your practice daily (abhyasa), and simultaneously loosen your grip on how things 'should' be (vairagya). This combination works in meditation, career, and relationships alike.",
+      "quotes": ["The restraint of these modifications is achieved through practice and non-attachment. — 1.12"]
+    },
+    {
+      "id": "ashtanga",
+      "name": "Ashtanga Yoga",
+      "transliteration": "aṣṭāṅga yoga",
+      "definition": "The eight-limbed path of yoga: Yama (restraints), Niyama (observances), Asana (posture), Pranayama (breath control), Pratyahara (withdrawal of senses), Dharana (concentration), Dhyana (meditation), and Samadhi (absorption).",
+      "sutraRefs": ["2.29", "2.30", "2.46", "2.49", "2.54", "3.1", "3.2", "3.3"],
+      "modernApplication": "The eight limbs are a complete framework for living. Ethics and lifestyle (yama/niyama) support physical practice (asana/pranayama), which prepares the mind for inward focus (pratyahara through samadhi).",
+      "quotes": ["Yama, niyama, asana, pranayama, pratyahara, dharana, dhyana, and samadhi are the eight limbs. — 2.29"]
+    },
+    {
+      "id": "samadhi",
+      "name": "Samadhi",
+      "transliteration": "samādhi",
+      "definition": "Absorption — a state in which consciousness is fully focused and the distinction between observer and observed dissolves. Patanjali describes many gradations, from seeded (sabija) to seedless (nirbija) samadhi.",
+      "sutraRefs": ["1.17", "1.18", "1.46", "1.51", "3.3"],
+      "modernApplication": "Samadhi isn't a mystical escape — it's available in moments of complete presence: deep focus on work, absorption in art, or the stillness after breath meditation.",
+      "quotes": ["When even that impression is restrained, nirbija samadhi arises. — 1.51"]
+    },
+    {
+      "id": "kaivalya",
+      "name": "Kaivalya",
+      "transliteration": "kaivalya",
+      "definition": "Liberation — absolute independence of pure consciousness (Purusha) from the entanglements of nature (Prakriti). The final goal of yoga according to Patanjali.",
+      "sutraRefs": ["4.26", "4.34"],
+      "modernApplication": "Kaivalya is not withdrawal from life but freedom within it — acting without being enslaved by reactions, knowing yourself as the witness rather than the drama.",
+      "quotes": ["Then Purusha abides in its own nature — pure consciousness. — 4.34"]
+    },
+    {
+      "id": "klesha",
+      "name": "Klesha",
+      "transliteration": "kleśa",
+      "definition": "The five afflictions that cause suffering: ignorance (avidya), egoism (asmita), attachment (raga), aversion (dvesha), and clinging to life (abhinivesha).",
+      "sutraRefs": ["2.3", "2.4", "2.5", "2.6", "2.7", "2.8", "2.9"],
+      "modernApplication": "When you react strongly to something, ask which klesha is active. Am I attached to a pleasant outcome? Avoiding discomfort? Defending a fragile sense of self?",
+      "quotes": ["The afflictions are ignorance, egoism, attachment, aversion, and clinging to life. — 2.3"]
+    },
+    {
+      "id": "purusha-prakriti",
+      "name": "Purusha & Prakriti",
+      "transliteration": "puruṣa & prakṛti",
+      "definition": "Purusha is pure consciousness — the eternal witness. Prakriti is nature — the ever-changing material and mental world including the mind, body, and emotions.",
+      "sutraRefs": ["1.3", "1.4", "2.21", "4.34"],
+      "modernApplication": "You are the awareness that notices thoughts (Purusha), not the thoughts themselves (Prakriti). This distinction is the foundation of all yogic psychology.",
+      "quotes": ["Then the Seer abides in his own true nature. — 1.3"]
+    },
+    {
+      "id": "ishvara",
+      "name": "Ishvara",
+      "transliteration": "īśvara",
+      "definition": "A special Purusha untouched by afflictions, karma, or their results — a symbol of pure consciousness used as a focal point for devotion and surrender (ishvara pranidhana).",
+      "sutraRefs": ["1.23", "1.24", "1.27", "2.1", "2.45"],
+      "modernApplication": "Ishvara can be understood as whatever represents the highest for you — a divine principle, the universe, or the deepest wisdom within. Surrender to it reduces the ego's grip.",
+      "quotes": ["Or by devotion to Ishvara. — 1.23"]
+    },
+    {
+      "id": "pranayama",
+      "name": "Pranayama",
+      "transliteration": "prāṇāyāma",
+      "definition": "Breath control — the fourth limb of Ashtanga Yoga. Regulation of inhalation, exhalation, and retention steadies the mind and prepares it for meditation.",
+      "sutraRefs": ["1.34", "2.49", "2.50", "2.51", "2.52", "2.53"],
+      "modernApplication": "Simple breath practices — extending the exhale, box breathing, alternate nostril breathing — are accessible antidotes to anxiety and mental scatter.",
+      "quotes": ["Or by expulsion and retention of the breath. — 1.34"]
+    }
+  ]
+}

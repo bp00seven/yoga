@@ -1,0 +1,86 @@
+{
+  "padas": [
+    {
+      "id": 1,
+      "slug": "samadhi",
+      "sanskritTitle": "समाधि पाद",
+      "transliterationTitle": "Samādhi Pāda",
+      "englishTitle": "Chapter on Contemplation",
+      "sutraCount": 51,
+      "summary": "The opening chapter defines yoga, describes the nature of the mind and its fluctuations, and outlines the path toward stillness and samadhi — the settled, unified state of consciousness.",
+      "themes": [
+        "Definition of yoga as cessation of mental modifications",
+        "The five types of vrittis (mental fluctuations)",
+        "Abhyasa (practice) and vairagya (non-attachment)",
+        "Stages of samadhi and obstacles on the path",
+        "The nature of pure consciousness (Purusha)"
+      ],
+      "keySutras": [1, 2, 12, 14, 23, 30],
+      "dataFile": "data/sutras/pada-01.json",
+      "available": true
+    },
+    {
+      "id": 2,
+      "slug": "sadhana",
+      "sanskritTitle": "साधन पाद",
+      "transliterationTitle": "Sādhana Pāda",
+      "englishTitle": "Chapter on Practice",
+      "sutraCount": 55,
+      "summary": "The practical heart of the text: Kriya Yoga, the five kleshas (afflictions), karma, and Patanjali's full presentation of Ashtanga Yoga — the eight limbs from ethical restraints through sense withdrawal.",
+      "themes": [
+        "Kriya Yoga — tapas, svadhyaya, and ishvara pranidhana",
+        "The five kleshas and the mechanics of karma",
+        "Discriminative discernment (viveka khyati) as the path to freedom",
+        "Ashtanga Yoga — Yama, Niyama, Asana, Pranayama, Pratyahara",
+        "The yamas and niyamas in daily life",
+        "Pratyahara and preparation for meditation"
+      ],
+      "keySutras": [1, 2, 3, 28, 29, 30, 31, 32, 46, 47, 49, 54, 55],
+      "translationSource": "Swami Satchidananda, The Yoga Sutras of Patanjali (Integral Yoga Publications)",
+      "dataFile": "data/sutras/pada-02.json",
+      "available": true
+    },
+    {
+      "id": 3,
+      "slug": "vibhuti",
+      "sanskritTitle": "विभूति पाद",
+      "transliterationTitle": "Vibhūti Pāda",
+      "englishTitle": "Chapter on Powers",
+      "sutraCount": 55,
+      "summary": "The third chapter defines the inner limbs — dharana, dhyana, and samadhi — and samyama, their combined application. It then catalogues the siddhis (extraordinary capacities) that may arise, while repeatedly warning that attachment to powers obstructs samadhi and liberation.",
+      "themes": [
+        "Dharana, dhyana, and samadhi — the three internal limbs",
+        "Samyama and the light of wisdom (prajna)",
+        "Transformations of consciousness (parinama)",
+        "Siddhis from samyama on objects, body, and elements",
+        "The warning: powers are obstacles to samadhi",
+        "Taraka knowledge and the threshold of kaivalya"
+      ],
+      "keySutras": [1, 2, 3, 4, 5, 6, 16, 17, 20, 21, 37, 38, 39, 45, 51, 52, 54, 55],
+      "translationSource": "Swami Satchidananda, The Yoga Sutras of Patanjali (Integral Yoga Publications)",
+      "dataFile": "data/sutras/pada-03.json",
+      "available": true
+    },
+    {
+      "id": 4,
+      "slug": "kaivalya",
+      "sanskritTitle": "कैवल्य पाद",
+      "transliterationTitle": "Kaivalya Pāda",
+      "englishTitle": "Chapter on Liberation",
+      "sutraCount": 34,
+      "summary": "The culminating chapter: how siddhis arise, the mechanics of karma and samskaras, the relationship between Purusha (consciousness) and the mind, and the progressive stages culminating in kaivalya — absolute independence of the Seer.",
+      "themes": [
+        "Origins of siddhis and created minds",
+        "Karma, samskaras, and the chain of memory",
+        "The mind as object — not self-luminous",
+        "The Seer and the seen — samyoga and its cause (avidya)",
+        "The cloud of virtue (dharma-megha) and cessation of karma",
+        "Kaivalya — Purusha resting in its own nature"
+      ],
+      "keySutras": [6, 7, 9, 11, 15, 18, 19, 22, 23, 24, 25, 26, 27, 29, 30, 34],
+      "translationSource": "Swami Satchidananda, The Yoga Sutras of Patanjali (Integral Yoga Publications)",
+      "dataFile": "data/sutras/pada-04.json",
+      "available": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "terms": [
+    {"id": "abhyasa", "term": "Abhyasa", "transliteration": "abhyāsa", "definition": "Sustained, earnest practice — the effort to stabilize in the state of inner stillness.", "relatedSutras": ["1.12", "1.13", "1.14"]},
+    {"id": "asana", "term": "Asana", "transliteration": "āsana", "definition": "Posture — the third limb of yoga. A steady, comfortable seat for meditation.", "relatedSutras": ["2.46", "2.47", "2.48"]},
+    {"id": "asmita", "term": "Asmita", "transliteration": "asmitā", "definition": "Egoism — identification with the small self, one of the five kleshas.", "relatedSutras": ["2.3", "2.6"]},
+    {"id": "avidya", "term": "Avidya", "transliteration": "avidyā", "definition": "Ignorance — the root affliction; mistaking the impermanent for permanent, the impure for pure.", "relatedSutras": ["2.3", "2.4", "2.5"]},
+    {"id": "chitta", "term": "Chitta", "transliteration": "citta", "definition": "Mind-stuff — the field of consciousness including all mental modifications.", "relatedSutras": ["1.2", "1.4"]},
+    {"id": "dharana", "term": "Dharana", "transliteration": "dhāraṇā", "definition": "Concentration — fixing the mind on a single point; the sixth limb of yoga.", "relatedSutras": ["3.1"]},
+    {"id": "dhyana", "term": "Dhyana", "transliteration": "dhyāna", "definition": "Meditation — unbroken flow of attention toward one object; the seventh limb.", "relatedSutras": ["3.2"]},
+    {"id": "dvesha", "term": "Dvesha", "transliteration": "dveṣa", "definition": "Aversion — repulsion toward unpleasant experiences; one of the five kleshas.", "relatedSutras": ["2.3", "2.8"]},
+    {"id": "gunas", "term": "Gunas", "transliteration": "guṇa", "definition": "The three qualities of nature: sattva (clarity), rajas (activity), and tamas (inertia).", "relatedSutras": ["1.16", "4.13"]},
+    {"id": "ishvara", "term": "Ishvara", "transliteration": "īśvara", "definition": "The Lord — a special Purusha free from karma and afflictions; object of devotion.", "relatedSutras": ["1.23", "1.24"]},
+    {"id": "kaivalya", "term": "Kaivalya", "transliteration": "kaivalya", "definition": "Liberation — absolute independence of consciousness from nature.", "relatedSutras": ["4.26", "4.34"]},
+    {"id": "klesha", "term": "Klesha", "transliteration": "kleśa", "definition": "Affliction — a cause of suffering; there are five root kleshas.", "relatedSutras": ["2.3"]},
+    {"id": "nirodha", "term": "Nirodha", "transliteration": "nirodha", "definition": "Restraint or cessation — especially of mental modifications (vrittis).", "relatedSutras": ["1.2", "1.12"]},
+    {"id": "niyama", "term": "Niyama", "transliteration": "niyama", "definition": "Observances — inner disciplines including purity, contentment, and self-study.", "relatedSutras": ["2.32"]},
+    {"id": "om", "term": "Om (Pranava)", "transliteration": "oṃ (praṇava)", "definition": "The sacred syllable designating Ishvara; used in japa meditation.", "relatedSutras": ["1.27", "1.28"]},
+    {"id": "prakriti", "term": "Prakriti", "transliteration": "prakṛti", "definition": "Nature — the material and mental world; everything that changes.", "relatedSutras": ["1.45", "4.34"]},
+    {"id": "pranayama", "term": "Pranayama", "transliteration": "prāṇāyāma", "definition": "Breath control — regulation of prana through breathing techniques.", "relatedSutras": ["1.34", "2.49"]},
+    {"id": "pratyahara", "term": "Pratyahara", "transliteration": "pratyāhāra", "definition": "Withdrawal of the senses — turning attention inward; the fifth limb.", "relatedSutras": ["2.54", "2.55"]},
+    {"id": "purusha", "term": "Purusha", "transliteration": "puruṣa", "definition": "Pure consciousness — the eternal witness, distinct from all changing phenomena.", "relatedSutras": ["1.3", "2.21"]},
+    {"id": "raga", "term": "Raga", "transliteration": "rāga", "definition": "Attachment — craving for pleasant experiences; one of the five kleshas.", "relatedSutras": ["2.3", "2.7"]},
+    {"id": "samadhi", "term": "Samadhi", "transliteration": "samādhi", "definition": "Absorption — complete focus of consciousness; the eighth limb and goal of meditation.", "relatedSutras": ["1.17", "1.51", "3.3"]},
+    {"id": "samskara", "term": "Samskara", "transliteration": "saṃskāra", "definition": "Subconscious impression — mental grooves formed by repeated experience.", "relatedSutras": ["1.18", "1.50"]},
+    {"id": "sutra", "term": "Sutra", "transliteration": "sūtra", "definition": "Aphorism — a terse, precise verse designed to be unpacked through study and practice.", "relatedSutras": ["1.1"]},
+    {"id": "vairagya", "term": "Vairagya", "transliteration": "vairāgya", "definition": "Non-attachment — freedom from craving; the complement to abhyasa.", "relatedSutras": ["1.12", "1.15", "1.16"]},
+    {"id": "vritti", "term": "Vritti", "transliteration": "vṛtti", "definition": "Mental modification — any ripple in the field of consciousness.", "relatedSutras": ["1.2", "1.5", "1.6"]},
+    {"id": "yama", "term": "Yama", "transliteration": "yama", "definition": "Restraints — ethical foundations including non-violence, truthfulness, and non-stealing.", "relatedSutras": ["2.30", "2.31"]},
+    {"id": "yoga", "term": "Yoga", "transliteration": "yoga", "definition": "Union; in Patanjali's definition, the cessation of mental modifications.", "relatedSutras": ["1.1", "1.2"]}
+  ]
+}

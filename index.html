@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yoga Sutras Guide — a practical, calm reference for studying Patanjali's Yoga Sutras. Explore all four Padas, core concepts, glossary, and study tools.">
+  <meta name="theme-color" content="#8fa68e">
+  <title>Yoga Sutras Guide — A Practical Companion to Patanjali</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Libre+Baskerville:ital@0;1&family=Noto+Sans+Devanagari:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            sand: { DEFAULT: '#f5f0e8', dark: '#2a2520' },
+            sage: { DEFAULT: '#8fa68e', dark: '#6b8570' },
+            gold: { DEFAULT: '#c4a962', light: '#d4bc7a' },
+            earth: { DEFAULT: '#3d3229', light: '#5c4f42' },
+            cream: '#faf8f4',
+            muted: '#7a7268',
+          },
+          fontFamily: {
+            sans: ['DM Sans', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/theme.js"></script>
+</head>
+<body class="min-h-screen flex flex-col lotus-bg">
+  <div id="site-header"></div>
+  <div id="search-modal-container"></div>
+
+  <main id="main-content" class="flex-1">
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
+        <div class="max-w-2xl">
+          <p class="text-sage font-medium tracking-wide uppercase text-sm mb-4">A practical companion</p>
+          <h1 class="text-4xl sm:text-5xl font-semibold text-earth dark:text-sand leading-tight mb-6">
+            The Yoga Sutras of Patanjali
+          </h1>
+          <p class="text-lg text-muted leading-relaxed mb-8">
+            Two thousand years ago, Patanjali distilled the essence of yoga into 196 concise aphorisms — a map for training the mind, deepening meditation, and discovering lasting inner freedom. This guide makes that wisdom accessible for modern study.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="padas.html" class="inline-flex items-center gap-2 px-6 py-3 bg-sage text-white rounded-xl font-medium hover:bg-sage-dark transition-colors">
+              Explore the Four Padas
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="concepts.html" class="inline-flex items-center px-6 py-3 border border-sage/30 text-earth dark:text-sand rounded-xl font-medium hover:bg-sand/50 dark:hover:bg-earth-light/10 transition-colors">
+              Core Concepts
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sutra of the Day -->
+    <section class="max-w-5xl mx-auto px-4 sm:px-6 pb-12" aria-labelledby="sotd-heading">
+      <div id="sutra-of-day" class="bg-sand/60 dark:bg-earth-light/10 rounded-2xl border border-sage/20 p-6 sm:p-8">
+        <div class="flex items-center gap-2 mb-4">
+          <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <h2 id="sotd-heading" class="text-sm font-semibold uppercase tracking-wide text-sage">Sutra of the Day</h2>
+        </div>
+        <div id="sotd-content" class="animate-pulse">
+          <div class="h-4 bg-sage/20 rounded w-24 mb-4"></div>
+          <div class="h-6 bg-sage/20 rounded w-full mb-2"></div>
+          <div class="h-6 bg-sage/20 rounded w-3/4"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Patanjali -->
+    <section class="max-w-5xl mx-auto px-4 sm:px-6 py-12 border-t border-sage/20">
+      <div class="grid md:grid-cols-2 gap-10">
+        <div>
+          <h2 class="text-2xl font-semibold text-earth dark:text-sand mb-4">Who was Patanjali?</h2>
+          <p class="text-muted leading-relaxed mb-4">
+            Patanjali is the sage credited with compiling the Yoga Sutras — though little is known about his life with certainty. Tradition places him around the 2nd century BCE to 4th century CE. His work is not a religion but a practical psychology of consciousness.
+          </p>
+          <p class="text-muted leading-relaxed">
+            The text consists of 196 sutras (aphorisms) organized into four chapters (Padas), each addressing a different dimension of the yogic path — from defining yoga itself to describing ultimate liberation.
+          </p>
+        </div>
+        <div>
+          <h2 class="text-2xl font-semibold text-earth dark:text-sand mb-4">Why it matters today</h2>
+          <p class="text-muted leading-relaxed mb-4">
+            In an age of distraction and anxiety, Patanjali's insights into the nature of mind remain strikingly relevant. The Sutras offer tools — not beliefs — for understanding why we suffer and how sustained practice can lead to clarity and peace.
+          </p>
+          <p class="text-muted leading-relaxed">
+            Whether you practice asana, meditate, or simply seek a wiser relationship with your thoughts, the Yoga Sutras provide a timeless framework.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four Padas Overview -->
+    <section class="max-w-5xl mx-auto px-4 sm:px-6 py-12 border-t border-sage/20" aria-labelledby="padas-heading">
+      <h2 id="padas-heading" class="text-2xl font-semibold text-earth dark:text-sand mb-2">The Four Padas</h2>
+      <p class="text-muted mb-8">Each chapter explores a distinct aspect of the yogic journey.</p>
+      <div id="padas-overview" class="grid sm:grid-cols-2 gap-4">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Continue Reading -->
+    <section id="continue-reading" class="max-w-5xl mx-auto px-4 sm:px-6 py-12 border-t border-sage/20 hidden" aria-labelledby="continue-heading">
+      <h2 id="continue-heading" class="text-xl font-semibold text-earth dark:text-sand mb-4">Continue Reading</h2>
+      <a id="continue-link" href="#" class="inline-flex items-center gap-2 text-sage hover:text-sage-dark font-medium transition-colors"></a>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/home.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => YSGApp.initLayout('home'));
+  </script>
+</body>
+</html>

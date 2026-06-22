@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive study tools for the Yoga Sutras — quizzes, reflection prompts, bookmarks, and reading progress.">
+  <title>Study Tools — Yoga Sutras Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Libre+Baskerville:ital@0;1&family=Noto+Sans+Devanagari:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { sand: { DEFAULT: '#f5f0e8', dark: '#2a2520' }, sage: { DEFAULT: '#8fa68e', dark: '#6b8570' }, gold: { DEFAULT: '#c4a962', light: '#d4bc7a' }, earth: { DEFAULT: '#3d3229', light: '#5c4f42' }, cream: '#faf8f4', muted: '#7a7268' }, fontFamily: { sans: ['DM Sans', 'system-ui', 'sans-serif'] } } } };
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/theme.js"></script>
+</head>
+<body class="min-h-screen flex flex-col lotus-bg">
+  <div id="site-header"></div>
+  <div id="search-modal-container"></div>
+
+  <main id="main-content" class="flex-1 max-w-5xl mx-auto px-4 sm:px-6 py-12 w-full">
+    <header class="mb-10">
+      <h1 class="text-3xl sm:text-4xl font-semibold text-earth dark:text-sand mb-3">Study Tools</h1>
+      <p class="text-muted text-lg leading-relaxed max-w-2xl">
+        Track your progress, save favorite sutras, and deepen your understanding with reflection prompts. All data is stored locally in your browser.
+      </p>
+    </header>
+
+    <!-- Progress Overview -->
+    <section class="mb-12" aria-labelledby="progress-heading">
+      <h2 id="progress-heading" class="text-xl font-semibold text-earth dark:text-sand mb-4">Reading Progress</h2>
+      <div id="progress-overview" class="grid sm:grid-cols-2 gap-4">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Bookmarks -->
+    <section class="mb-12" aria-labelledby="bookmarks-heading">
+      <h2 id="bookmarks-heading" class="text-xl font-semibold text-earth dark:text-sand mb-4">Bookmarked Sutras</h2>
+      <div id="bookmarks-list" class="space-y-2">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Eight Limbs Quiz -->
+    <section class="mb-12" aria-labelledby="limbs-heading">
+      <h2 id="limbs-heading" class="text-xl font-semibold text-earth dark:text-sand mb-2">Reflection: The Eight Limbs</h2>
+      <p class="text-muted text-sm mb-6">Which of the eight limbs of Ashtanga Yoga are you currently practicing? Select all that apply.</p>
+      <div id="limbs-quiz" class="space-y-3">
+        <!-- Populated by JS -->
+      </div>
+      <button id="limbs-submit" class="mt-4 px-5 py-2.5 bg-sage text-white rounded-xl font-medium hover:bg-sage-dark transition-colors">Save Reflection</button>
+      <p id="limbs-result" class="mt-4 text-sm text-muted hidden"></p>
+    </section>
+
+    <!-- Concept Matching -->
+    <section class="mb-12" aria-labelledby="matching-heading">
+      <h2 id="matching-heading" class="text-xl font-semibold text-earth dark:text-sand mb-2">Concept Matching</h2>
+      <p class="text-muted text-sm mb-6">Match each Sanskrit term to its definition.</p>
+      <div id="matching-quiz" class="space-y-4">
+        <!-- Populated by JS -->
+      </div>
+      <button id="matching-check" class="mt-4 px-5 py-2.5 bg-sage text-white rounded-xl font-medium hover:bg-sage-dark transition-colors">Check Answers</button>
+      <p id="matching-result" class="mt-4 text-sm hidden"></p>
+    </section>
+
+    <!-- Daily Reflection -->
+    <section aria-labelledby="reflection-heading">
+      <h2 id="reflection-heading" class="text-xl font-semibold text-earth dark:text-sand mb-4">Daily Reflection Prompts</h2>
+      <div id="reflection-prompts" class="space-y-3">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/study.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => YSGApp.initLayout('study'));
+  </script>
+</body>
+</html>

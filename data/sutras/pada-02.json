@@ -1,0 +1,476 @@
+{
+  "padaId": 2,
+  "padaSlug": "sadhana",
+  "title": "Sādhana Pāda",
+  "translationSource": "Swami Satchidananda, The Yoga Sutras of Patanjali (Integral Yoga Publications)",
+  "keySutras": [
+    1,
+    2,
+    3,
+    28,
+    29,
+    30,
+    31,
+    32,
+    46,
+    47,
+    49,
+    54,
+    55
+  ],
+  "sutras": [
+    {
+      "number": 1,
+      "sanskrit": "तपःस्वाध्यायेश्वरप्रणिधानानि क्रियायोगः",
+      "transliteration": "tapaḥ-svādhyāya-īśvara-praṇidhānāni kriyā-yogaḥ",
+      "translation": "Accepting pain as help for purification, study of spiritual books and surrender to God constitute Yoga in practice.",
+      "explanation": "**Literal Meaning:** Kriya Yoga — the yoga of action — consists of three practices: tapas (accepting pain as help for purification), svadhyaya (study of spiritual books), and ishvara pranidhana (surrender to God).\n\n**Deeper Intent:** Patanjali opens the practical chapter not with philosophy but with doing. Kriya Yoga is the active doorway to the entire path — a triad that burns impurities (ashuddhi) and prepares the mind for deeper states. Swami Satchidananda stresses that tapas does not mean seeking suffering; it means willingly accepting the discomfort that comes with discipline — the heat of self-restraint, early rising, fasting, or enduring what the ego rejects. Svadhyaya is not mere intellectual reading but study that turns the mirror inward: sacred texts, mantra, and honest self-observation. Ishvara pranidhana is surrender of the fruits of action and of the separate 'I' to the Divine — the antidote to ego-driven practice. These three mirror the later niyamas (tapas, svadhyaya, ishvara pranidhana) but here function as the entry-level sadhana for all aspirants.\n\n**Practical Application:** Begin each day with one tapas: keep a commitment even when inconvenient (a fixed meditation time, a dietary discipline, or speaking less). Dedicate fifteen minutes to svadhyaya — read a passage from the Yoga Sutras or Bhagavad Gita and ask, 'How does this apply to my mind today?' End practice with a simple surrender: 'Not my will, but Thy will.' When resistance arises, reframe it as tapas — pain accepted for purification, not punishment.\n\n**Contemplative Insight:** Kriya Yoga is called 'yoga in practice' because realization without discipline remains theoretical. The three limbs work together: tapas provides heat, svadhyaya provides light, and surrender provides space. None alone suffices; together they constitute the living fire of sadhana.",
+      "audio": null,
+      "keyCommentary": "Kriya Yoga — tapas (accepting pain for purification), svadhyaya (self-study), and ishvara pranidhana (surrender) — is the active entry point to the entire path. Satchidananda emphasizes that 'accepting pain' means willingly undergoing the discomfort of discipline, not seeking suffering."
+    },
+    {
+      "number": 2,
+      "sanskrit": "समाधिभावनार्थः क्लेशतनूकरणार्थश्च",
+      "transliteration": "samādhi-bhāvanārthaḥ kleśa-tanu-karaṇārthaś ca",
+      "translation": "The practice of Yoga is to reduce afflictions and bring about samadhi.",
+      "explanation": "**Literal Meaning:** The purpose of this practice is twofold: to cultivate samadhi (samadhi-bhavana) and to reduce the afflictions to a mere shadow of their former strength (klesha-tanu-karana).\n\n**Deeper Intent:** Every technique Patanjali will teach in this chapter serves one or both of these aims. Samadhi-bhavana is not chasing exotic states but systematically creating the conditions in which absorption becomes natural — a mind thinned of disturbance, ethics stabilized, senses withdrawn. Klesha-tanu-karana means the afflictions are not instantly destroyed but attenuated — weakened like a fire banked to embers. This is realistic spirituality: progress is measured in reduced reactivity, not perfection. Kriya Yoga addresses the gross layer; meditation (introduced later in this chapter) addresses the subtle and active forms.\n\n**Practical Application:** Evaluate your practice against these two criteria weekly: (1) Are afflictions weaker? Notice whether anger lasts minutes instead of hours, whether craving is less compulsive. (2) Is samadhi nearer? Even brief moments of unbroken inner stillness count. If ethics slip, expect kleshas to flare; if meditation is skipped, expect samadhi to recede. Align daily choices with both goals.\n\n**Contemplative Insight:** Patanjali never separates ethics from samadhi. Reducing afflictions and cultivating absorption are two sides of one coin — a peaceful mind meditates more easily, and meditation further weakens the afflictions.",
+      "audio": null,
+      "keyCommentary": "This sutra states the twin goal of all practice: reduce afflictions and cultivate samadhi. Every technique in this chapter serves one or both of these aims."
+    },
+    {
+      "number": 3,
+      "sanskrit": "अविद्यास्मितारागद्वेषाभिनिवेशाः क्लेशाः",
+      "transliteration": "avidyā-asmitā-rāga-dveṣābhiniveśāḥ kleśāḥ",
+      "translation": "Ignorance, egoism, attachment, hatred and clinging to bodily life are the five afflictions.",
+      "explanation": "**Literal Meaning:** The five afflictions (kleshas) are: avidya (ignorance), asmita (egoism), raga (attachment), dvesha (aversion), and abhinivesha (clinging to bodily life).\n\n**Deeper Intent:** These five are the root causes of all suffering in Patanjali's map. They are not moral failings in a conventional sense but structural distortions of consciousness — ways the mind misperceives reality and then acts from that misperception. Avidya is the parent; the other four are its offspring. Satchidananda's practical counsel: memorize these five and, when suffering arises, ask which klesha is operating. This simple inquiry transforms vague distress into workable insight. The kleshas explain why intelligent people repeat harmful patterns — not from lack of willpower alone but from unrecognized affliction driving thought and action.\n\n**Practical Application:** Keep a 'klesha log' for one week. When disturbed, pause and name the affliction: Am I confused about what is permanent? (avidya) Am I defending an image of myself? (asmita) Am I chasing a pleasant memory? (raga) Am I pushing something away? (dvesha) Am I anxious about loss or death? (abhinivesha) Naming alone creates space between you and the reaction.\n\n**Contemplative Insight:** The kleshas are universal — they operate in saints and sinners alike. Yoga does not ask us to feel ashamed of them but to see them clearly. Recognition is the beginning of freedom.",
+      "audio": null,
+      "keyCommentary": "Memorize these five: ignorance, ego, attachment, aversion, clinging to life. When you suffer, ask which klesha is operating. This simple inquiry is transformative."
+    },
+    {
+      "number": 4,
+      "sanskrit": "अविद्या क्षेत्रमुत्तरेषां प्रसुप्ततनुविच्छिन्नोदाराणाम्",
+      "transliteration": "avidyā kṣetram uttareṣāṃ prasupta-tanu-vicchinnodārāṇām",
+      "translation": "Ignorance is the field for the others mentioned after it, whether they be dormant, feeble, intercepted or sustained.",
+      "explanation": "**Literal Meaning:** Ignorance (avidya) is the field in which the other afflictions grow, whether those afflictions are dormant (prasupta), feeble (tanu), intercepted (vichhinna), or fully active and sustained (udara).\n\n**Deeper Intent:** The four states describe a spectrum of klesha activity. Prasupta: latent in the subconscious, like seeds waiting for conditions. Tanu: weakened by practice but not gone. Vichhinna: temporarily suppressed — you may feel free until the right trigger appears. Udara: fully operative, dominating consciousness. Regardless of state, avidya remains the soil. Without uprooting ignorance, suppressed afflictions resurface. This explains spiritual 'relapses' — practice may intercept raga or dvesha without touching the underlying confusion about Self and not-Self.\n\n**Practical Application:** Notice which state your dominant klesha occupies today. If anger (dvesha) feels absent, ask whether it is truly weak or merely intercepted — what would happen if you were insulted? If desire feels quiet, what happens when your favorite pleasure is offered? Honest assessment prevents the illusion that surface calm equals deep transformation.\n\n**Contemplative Insight:** A yogi works at every level: burning seeds in samadhi, weakening habits through ethics, intercepting reactions through pratipaksha bhavana, and ultimately dissolving avidya through viveka — discriminative wisdom.",
+      "audio": null
+    },
+    {
+      "number": 5,
+      "sanskrit": "अनित्याशुचिदुःखानात्मसु नित्यशुचिसुखात्मख्यातिरविद्या",
+      "transliteration": "anityā-aśuci-duḥkha-anātmasu nitya-śuci-sukha-ātmakhyatir avidyā",
+      "translation": "To think of what is not eternal, pure, happy or the Self as eternal, pure, happy and the Self is ignorance.",
+      "explanation": "**Literal Meaning:** Ignorance is taking what is impermanent, impure, sorrowful, and not the Self (anitya, ashuchi, duhkha, anatman) to be permanent, pure, joyful, and the Self (nitya, shuchi, sukha, atman).\n\n**Deeper Intent:** This sutra defines avidya with surgical precision — four confusions that drive all suffering. We treat the body as eternal though it ages; we treat sensory pleasure as pure though it depends on changing conditions; we treat worldly gain as lasting happiness though it always ends; we identify the ego-personality as the true Self though it is a construct. Satchidananda emphasizes that these are not abstract errors but lived mistakes: chasing security in what cannot endure, seeking fulfillment in what leaves residue, and building identity on what is not our essence. Every klesha flows from one or more of these confusions.\n\n**Practical Application:** Apply the fourfold test when strongly attracted or averted: Is this permanent or changing? Is it truly pure or mixed with compromise? Does it bring lasting joy or eventual pain? Is this my Self or something I observe? A relationship, role, possession, or opinion rarely survives all four questions intact — and that is not cynicism but clarity.\n\n**Contemplative Insight:** Avidya is not lack of information but misidentification at the level of being. The cure is not more data but seeing — viveka — which Patanjali will prescribe as the direct means to liberation.",
+      "audio": null
+    },
+    {
+      "number": 6,
+      "sanskrit": "द्रग्दर्शनशक्त्योरेकात्मता इवास्मिता",
+      "transliteration": "drag-darśana-śaktyor ekātmata iva asmitā",
+      "translation": "The sense of 'I-am-ness' is identifying the Seer with the instrument of seeing.",
+      "explanation": "**Literal Meaning:** Egoism (asmita) is the apparent fusion of two powers — the power of the Seer (drig) and the power of seeing (darshana-shakti, the mind) — as if they were one.\n\n**Deeper Intent:** Asmita is subtler than pride or arrogance. It is the basic 'I-am-ness' that arises when pure consciousness reflects in the mind-stuff and we mistake the reflection for the source — like thinking the face in the mirror is the person. The mind is the instrument; consciousness is the user. Asmita collapses this distinction. Satchidananda notes that even 'I am a yogi' or 'I am spiritual' can be asmita if the role is taken as identity. Asmita feeds raga and dvesha because whatever pleasures or threatens the constructed 'I' becomes personally charged.\n\n**Practical Application:** In meditation, notice the moment 'I am meditating' arises — that claim is asmita observing itself. Gently ask: Who is aware of this thought? The question does not produce an answer in words but may reveal awareness prior to the 'I' label. In daily life, watch phrases like 'I was hurt' — was awareness hurt, or was an image in the mind?\n\n**Contemplative Insight:** Asmita is necessary for functioning in the world — we need a practical sense of self to navigate life. Yoga targets not functional identity but the mistaken belief that this personality is our ultimate nature.",
+      "audio": null
+    },
+    {
+      "number": 7,
+      "sanskrit": "सुखानुशयी रागः",
+      "transliteration": "sukha-anuśayī rāgaḥ",
+      "translation": "Attachment is that which follows identification with pleasurable experiences.",
+      "explanation": "**Literal Meaning:** Attachment (raga) is that which follows upon (anushayi) identification with pleasurable experience (sukha).\n\n**Deeper Intent:** Raga is not enjoyment itself but the clinging residue after we merge with pleasure — the craving for repetition, the fear of loss, the mental replay. Satchidananda teaches that pleasure is not the problem; identification is. When we say 'I was happy when...' and then pursue that condition as essential to our wellbeing, raga binds us. It creates the endless cycle of seeking, brief satisfaction, and renewed seeking. Raga pairs with avidya: we believe pleasure in objects will give lasting fulfillment.\n\n**Practical Application:** When craving arises, trace it: What pleasant experience am I trying to recover or extend? Can I enjoy this moment without needing it to continue? Practice 'enjoy and release' — savor food, company, or success without mentally contracting around them. Notice how raga speaks: 'I need this to be happy.'\n\n**Contemplative Insight:** Raga softens not by rejecting pleasure but by enjoying without ownership. The same experience, met with open appreciation rather than grasping, leaves no binding residue.",
+      "audio": null
+    },
+    {
+      "number": 8,
+      "sanskrit": "दुःखानुशयी द्वेषः",
+      "transliteration": "duḥkha-anuśayī dveṣaḥ",
+      "translation": "Aversion is that which follows identification with painful experiences.",
+      "explanation": "**Literal Meaning:** Aversion (dvesha) is that which follows upon identification with painful experience (duhkha).\n\n**Deeper Intent:** Dvesha is the flip side of raga — not merely disliking pain but the deep avoidance pattern formed when we identify with hurt. We push away people, situations, feelings, and even thoughts associated with past pain. Satchidananda points out that dvesha often operates disguised as judgment, righteousness, or 'boundaries' that are really unhealed aversion. Like raga, dvesha assumes the painful experience defines us: 'I cannot bear this because I am the one who was wounded.'\n\n**Practical Application:** When irritation or hatred flares, ask: What old pain is this touching? Can I feel the sensation without the story of 'I hate this'? Pratipaksha bhavana (cultivating opposite thoughts) begins here — not suppressing aversion but meeting it with understanding. Sometimes the opposite of hatred toward another is compassion; sometimes toward a situation it is acceptance.\n\n**Contemplative Insight:** Raga and dvesha together keep the mind swinging like a pendulum — never at rest. Freedom lies in experiencing both pleasure and pain without building identity on either.",
+      "audio": null
+    },
+    {
+      "number": 9,
+      "sanskrit": "स्वरसवाही विदुषोऽपि समारूढोऽभिनिवेशः",
+      "transliteration": "svarasavāhī viduṣo 'pi samārūḍho 'bhiniveśaḥ",
+      "translation": "Clinging to life, flowing by its own potency, exists even in the wise.",
+      "explanation": "**Literal Meaning:** Clinging to life (abhinivesha), flowing by its own nature (svarasavahi), is established even in the wise (vidushah api).\n\n**Deeper Intent:** Abhinivesha is the instinctive will to live — the deepest clinging, rooted not merely in this life's experiences but in the momentum of countless births. Patanjali's startling claim is that even the wise feel it; it is not erased by intellect alone. Satchidananda explains this as the subtle fear of death and loss that persists beneath philosophical acceptance. It fuels anxiety, overprotection, and resistance to change. Abhinivesha is avidya's most tenacious child because it directly threatens the body-identification that avidya protects.\n\n**Practical Application:** Observe fear of loss — of health, relationships, status, or life itself — without shaming it. Abhinivesha acknowledged becomes workable; denied, it drives unconscious behavior. Contemplate impermanence not morbidly but as medicine: 'This too will change.' Surrender practices (ishvara pranidhana) directly address abhinivesha by placing life in larger hands.\n\n**Contemplative Insight:** The wise feel abhinivesha but are not ruled by it. They live fully while knowing they are not the body that clings.",
+      "audio": null
+    },
+    {
+      "number": 10,
+      "sanskrit": "ते प्रतिप्रसवहेयाः सूक्ष्माः",
+      "transliteration": "te pratiprasava-heyāḥ sūkṣmāḥ",
+      "translation": "These subtle afflictions are to be overcome by resolving them back into their origin.",
+      "explanation": "**Literal Meaning:** These afflictions in their subtle form (sukshma) are to be overcome by resolving them back into their origin (pratiprasava) — a return to the source.\n\n**Deeper Intent:** Pratiprasava is the reverse of evolution — tracing kleshas back through the layers of mind to their root in primordial ignorance, rather than fighting each manifestation separately. Subtle kleshas are the dormant impressions (samskaras) and tendencies not currently active but waiting to sprout. Satchidananda connects this to deep meditation and samadhi, where the mind resolves back toward its source. This is not analysis but dissolution — like tracing a wave back to the ocean.\n\n**Practical Application:** Subtle work happens in sustained meditation and ethical living that prevents new impressions from forming. When a vague unease arises without clear cause, sit with it without naming — allow it to unfold backward toward silence. Complement active life with regular deep practice; pratiprasava is not accomplished by willpower alone.\n\n**Contemplative Insight:** Fighting every thought creates more waves. Pratiprasava asks: from where does this arise? Follow the thread inward until it dissolves.",
+      "audio": null
+    },
+    {
+      "number": 11,
+      "sanskrit": "ध्यानहेयास्तद्वृत्तयः",
+      "transliteration": "dhyāna-heyās tad-vṛttayaḥ",
+      "translation": "Their active afflictions are to be destroyed by meditation.",
+      "explanation": "**Literal Meaning:** The active afflictions (vrittayah) — those currently disturbing the mind — are to be destroyed (heya) by meditation (dhyana).\n\n**Deeper Intent:** When kleshas are udara — fully operative — intellectual understanding is insufficient. Dhyana is the direct remedy: sustained, unbroken flow of attention that burns active disturbance. Satchidananda distinguishes this from casual sitting; dhyana here means the meditative force that interrupts the affliction's momentum in real time. This pairs with sutra 10: subtle kleshas yield to pratiprasava; active ones yield to dhyana. Together they form the klesha protocol — reverse the subtle, meditate through the gross.\n\n**Practical Application:** When anger, craving, or fear is hot and present, move into formal meditation rather than acting out or suppressing. Even ten minutes of breath-focused dhyana can break the affliction's grip. Build daily meditation capacity so that when afflictions flare, you have a trained response. This is why Kriya Yoga alone is not enough — meditation must follow.\n\n**Contemplative Insight:** Analysis explains the klesha; meditation starves it of the attention it needs to survive.",
+      "audio": null
+    },
+    {
+      "number": 12,
+      "sanskrit": "क्लेशमूलः कर्माशयो दृष्टादृष्टजन्मवेदनीयः",
+      "transliteration": "kleśa-mūlaḥ karma-āśayo dṛṣṭa-adṛṣṭa-janma-vedanīyaḥ",
+      "translation": "The womb of karmas has its root in these afflictions and may be experienced in visible or invisible births.",
+      "explanation": "**Literal Meaning:** The womb of karma (karma-ashaya) has its root in the afflictions (klesha-mula) and is experienced in visible or invisible births (drishta-adrishta-janma).\n\n**Deeper Intent:** Karma-ashaya is the accumulated storehouse of impressions left by actions performed under the influence of kleshas. Every selfish act, every reaction born of ignorance, leaves a seed that must eventually sprout. Satchidananda teaches that 'visible and invisible births' means consequences ripen in this life or in lives beyond our current memory — the point is not to prove reincarnation but to understand that no klesha-driven action disappears without fruit. The afflictions are the root; karma is the trunk and branches.\n\n**Practical Application:** Examine today's actions: Were they free, or driven by ego, attachment, or fear? Klesha-driven actions deposit new seeds; conscious, selfless action does not bind. When facing difficult circumstances, consider: this may be fruit ripening — meet it with practice rather than planting new reactions. Reduce new karma-ashaya through yama-niyama before attempting to 'burn' old stores.\n\n**Contemplative Insight:** Karma is not punishment but physics — every affliction-laden action leaves a trace. Yoga interrupts the chain at the root: weaken kleshas, and karma loses its soil.",
+      "audio": null
+    },
+    {
+      "number": 13,
+      "sanskrit": "सति मूले तद्विपाको जात्यायुर्भोगाः",
+      "transliteration": "sati mūle tad-vipāko jāti-āyur-bhogāḥ",
+      "translation": "As long as the root exists, there will be fruition in birth, life and experience.",
+      "explanation": "**Literal Meaning:** As long as the root (mula) exists, its fruition (vipaka) manifests as birth (jati), span of life (ayus), and experience (bhoga).\n\n**Deeper Intent:** This sutra describes how karma-ashaya ripens into the conditions of existence itself — the type of birth, the length of life, and the quality of experiences encountered. Satchidananda interprets this cosmologically and psychologically: our circumstances reflect accumulated tendencies, yet the emphasis is not fatalism but mechanism. While the root of affliction remains, fruit continues to appear. Change the root — through Kriya Yoga, ethics, meditation — and future fruit changes. Present experience may be ripening past karma; present practice shapes what is 'not yet come' (sutra 16).\n\n**Practical Application:** Rather than resenting circumstances, ask: 'What is this teaching me? How can I respond without adding new binding karma?' Focus on the root — daily practice that weakens kleshas — rather than trying to manipulate outcomes. Trust that changing the cause changes the fruit, even if not immediately visible.\n\n**Contemplative Insight:** You may not choose the fruit ripening now, but you always choose the seeds you plant today.",
+      "audio": null
+    },
+    {
+      "number": 14,
+      "sanskrit": "ते ह्लादपरितापफलाः पुण्यापुण्यहेतुत्वात्",
+      "transliteration": "te hlāda-paritāpa-phalāḥ puṇya-apuṇya-hetutvāt",
+      "translation": "They bear fruit as joy or sorrow depending upon whether the cause was virtuous or non-virtuous.",
+      "explanation": "**Literal Meaning:** Those karmic fruits are experienced as joy or sorrow (hlada-paritapa) according to whether the cause was virtuous or non-virtuous (punya-apunya).\n\n**Deeper Intent:** Punya (meritorious action) ripens as pleasure; apunya (harmful action) ripens as pain — yet Patanjali will immediately complicate this in the next sutra by noting that even pleasure is suffering to the wise. Satchidananda emphasizes that 'virtuous' here means action free from kleshas or motivated by selflessness, not mere social conformity. Non-virtuous action includes harm done, caused, or approved — a theme developed in sutra 34. The law is precise: the quality of the cause determines the flavor of the fruit.\n\n**Practical Application:** Before acting, ask: Is this punya or apunya — does it reduce suffering or add to it? Include thoughts and speech, not just deeds. When pleasure arrives, receive it without building identity; when pain arrives, meet it without adding dvesha. Both are fruit — the wise remain even-minded.\n\n**Contemplative Insight:** Karmic joy still binds if it feeds raga; karmic sorrow can liberate if it turns the mind toward practice. The wise look beneath the surface feeling to the seed.",
+      "audio": null
+    },
+    {
+      "number": 15,
+      "sanskrit": "परिणामतापसंस्कारदुःखैर्गुणवृत्तिविरोधाच्च दुःखमेव सर्वं विवेकिनः",
+      "transliteration": "pariṇāma-tāpa-saṃskāra-duḥkhair guṇa-vṛtti-virodhāc ca duḥkham eva sarvaṃ vivekinaḥ",
+      "translation": "To the wise, all is indeed suffering on account of the suffering produced by the consequences of action, anxiety and impressions, and also on account of the conflicts between the three gunas and the senses.",
+      "explanation": "**Literal Meaning:** To the person of discrimination (vivekin), all is suffering (duhkham eva sarvam) because of the suffering inherent in change (parinama), anxiety (tapas), residual impressions (samskara), and the conflict among the gunas and the senses.\n\n**Deeper Intent:** This is one of Patanjali's most challenging teachings. The vivekin sees that even pleasure contains the seed of pain — because it changes (parinama-duhkha), because maintaining it causes anxiety (tapas-duhkha), because it leaves impressions that bind (samskara-duhkha), and because the gunas and senses are inherently in conflict. Satchidananda clarifies: this is not pessimism but clear seeing. The yogi does not become morose but stops seeking lasting fulfillment in what cannot provide it. This recognition motivates practice.\n\n**Practical Application:** Notice how every pleasure carries a shadow — fear of loss, need for more, or eventual boredom. Not to reject pleasure but to stop expecting it to satisfy the soul. Let this insight redirect energy toward practice, contentment (santosha), and inner peace rather than endless external adjustment.\n\n**Contemplative Insight:** The wise grieve less over loss because they never fully believed the gain was ultimate. This is freedom, not deprivation.",
+      "audio": null
+    },
+    {
+      "number": 16,
+      "sanskrit": "हेयं दुःखमनागतम्",
+      "transliteration": "heyaṃ duḥkham anāgatam",
+      "translation": "The misery which is not yet come can and is to be avoided.",
+      "explanation": "**Literal Meaning:** Future suffering (duhkham anagatam) is to be avoided (heyam) — and it can be avoided.\n\n**Deeper Intent:** After the sober analysis of suffering comes hope: what has not yet ripened can be prevented. Satchidananda calls this the optimistic heart of yoga — the chain of cause and effect is not fixed destiny but a process that practice interrupts. By weakening kleshas, acting ethically, and cultivating discrimination, future pain is reduced. This sutra bridges diagnosis (sutras 3–15) and prescription (the seer/seen analysis and eight limbs that follow).\n\n**Practical Application:** When facing a pattern that predictably leads to pain — a relationship dynamic, a habit, a reaction — intervene now. This is heyam applied: prevent the next explosion, the next regret, the next cycle. Daily Kriya Yoga, yama-niyama, and meditation are not optional extras but the practical means of avoiding what has not yet come.\n\n**Contemplative Insight:** Past fruit may be unavoidable; future fruit is negotiable. This is why we practice today.",
+      "audio": null
+    },
+    {
+      "number": 17,
+      "sanskrit": "द्रष्टृदृश्ययोः संयोगो हेयहेतुः",
+      "transliteration": "draṣṭṛ-dṛśyayoḥ saṃyogaḥ heya-hetuḥ",
+      "translation": "The cause of that which is to be avoided is the union of the Seer and the seen.",
+      "explanation": "**Literal Meaning:** The cause (hetu) of that which is to be avoided (heya — suffering) is the union (samyoga) of the Seer (drashtri) and the seen (drishya).\n\n**Deeper Intent:** Suffering arises not from the world itself but from the false joining of consciousness with its objects — the Seer identifying with what is seen. Satchidananda uses the image of pure light passing through colored glass and seeming to become colored. The Seer is never actually bound; the union is apparent, caused by avidya. Yoga's project is dis-union in the positive sense — separating what was never truly merged. This sutra defines the problem that the rest of the chapter and the eight limbs address.\n\n**Practical Application:** In moments of suffering, ask: 'Am I identified with this experience, or am I the awareness in which it appears?' The question loosens samyoga. Practice witnessing — watch thoughts, emotions, and sensations as objects rather than as 'me.' Asana and pranayama train this capacity in the body; meditation extends it to the mind.\n\n**Contemplative Insight:** The world is not the prison; identification is. The seen exists for experience and liberation — not for entrapment.",
+      "audio": null
+    },
+    {
+      "number": 18,
+      "sanskrit": "प्रकाशक्रियास्थितिशीलं भूतेन्द्रियात्मकं भोगापवर्गार्थं दृश्यम्",
+      "transliteration": "prakāśa-kriyā-sthiti-śīlaṃ bhūtendriyātmakaṃ bhogāpavargārthaṃ dṛśyam",
+      "translation": "The seen (nature) consists of the elements and the sense organs, is of the nature of illumination, activity and inertia, and its purpose is to provide experience and liberation.",
+      "explanation": "**Literal Meaning:** The seen (drishyam) consists of the elements and sense organs (bhutendriyatmakam), exhibits the nature of illumination, activity, and inertia (sattva, rajas, tamas), and exists for the purpose of experience (bhoga) and liberation (apavarga).\n\n**Deeper Intent:** Patanjali's cosmology in one sutra: all objects — including body, mind, and external world — are composed of the gunas operating through elements and senses. The seen is not enemy but instrument — designed to provide experience until the Seer recognizes its own nature and releases identification. Satchidananda emphasizes apavarga: nature's ultimate purpose is the Seer's freedom. The world is a school, not a trap.\n\n**Practical Application:** Engage with life knowing its purpose is education and liberation. When experiences arise — pleasant or painful — ask: 'What is this showing the Seer?' Use the body and senses consciously rather than being used by them. Practice seeing objects as drishya — phenomena appearing in awareness — rather than as absolute reality.\n\n**Contemplative Insight:** Nature performs its dance; the Seer's mistake is joining the dance as a dancer rather than watching as witness.",
+      "audio": null
+    },
+    {
+      "number": 19,
+      "sanskrit": "विशेषाविशेषलिङ्गमात्रालिङ्गानि गुणपर्वाणि",
+      "transliteration": "viśeṣa-aviśeṣa-liṅga-mātrāliṅgāni guṇa-parvāṇi",
+      "translation": "The stages of the gunas are the particularized, the unparticularized, the indicator-only and the signless.",
+      "explanation": "**Literal Meaning:** The stages (parvani) of the gunas are: the particularized (vishesha), the unparticularized (avishesha), the indicator-only (linga-matra), and the signless (alinga).\n\n**Deeper Intent:** This describes evolution's ladder — from gross particular forms to subtle undifferentiated principles. Vishesha: distinct objects (this cup, this body). Avishesha: subtle elements not yet particularized. Linga-matra: the finest indicator of matter, beyond ordinary perception. Alinga: the unmanifest root of nature (prakriti). Satchidananda notes this is not a demand to memorize metaphysics but to understand that all seen objects, however subtle, are still drishya — not the Seer.\n\n**Practical Application:** When meditation becomes subtle — light, bliss, visions — recognize these as gunic phenomena, still part of the seen. Do not cling to spiritual experiences as final truth. Progress means moving through experiences, not settling in them.\n\n**Contemplative Insight:** Every stage of nature, from rock to cosmic mind, is still object — only the Seer is subject.",
+      "audio": null
+    },
+    {
+      "number": 20,
+      "sanskrit": "द्रष्टा दृशिमात्रः शुद्धोऽपि प्रत्ययानुपश्यः",
+      "transliteration": "draṣṭā dṛśimātraḥ śuddho 'pi pratyayānupaśyaḥ",
+      "translation": "The Seer is nothing but the power of seeing which, although pure, appears to see through the mind.",
+      "explanation": "**Literal Meaning:** The Seer (drashta) is nothing but the power of seeing (drishimatrah), which though pure (shuddha) appears to see through the modifications of the mind (pratyaya).\n\n**Deeper Intent:** Consciousness itself does not act, change, or suffer — it only witnesses. Yet through the mind's modifications (thoughts, images, memories), it appears to participate in experience. Satchidananda: the Seer is like the sun — unaffected by what it illuminates. This sutra establishes the Seer's nature as pure awareness, setting up the solution to samyoga.\n\n**Practical Application:** In meditation, rest as the knower rather than the known. When thoughts arise, notice: something knows these thoughts. That knowing is closer to your nature than any content of mind. Practice this shift repeatedly — from 'I am thinking' to 'thinking is appearing.'\n\n**Contemplative Insight:** You have never been the thoughts; you have always been the light in which thoughts are seen.",
+      "audio": null
+    },
+    {
+      "number": 21,
+      "sanskrit": "तदर्थ एव दृश्यस्यात्मा",
+      "transliteration": "tad-artha eva dṛśyasya ātmā",
+      "translation": "The essence or nature of the seen is only for the sake of the Seer.",
+      "explanation": "**Literal Meaning:** The essence (atma) of the seen exists only for the sake (artha eva) of the Seer (drashta).\n\n**Deeper Intent:** The entire panorama of nature — body, world, mind — exists as a stage for the Seer's recognition. Satchidananda: this gives dignity to all experience; nothing is meaningless. Pain and pleasure both serve awakening when met with understanding. The seen has no independent ultimate purpose; its value is in what it reveals to consciousness.\n\n**Practical Application:** Reframe difficulty: 'This is for the Seer's awakening.' Not fatalism, but trust that experience, rightly met, serves liberation. Engage with responsibilities and relationships knowing they are contexts for practice, not distractions from it.\n\n**Contemplative Insight:** When the student is ready, the world teaches. The seen is the compassionate instructor of the Seer.",
+      "audio": null
+    },
+    {
+      "number": 22,
+      "sanskrit": "कृतार्थं प्रति नष्टमप्यनष्टं तदन्यसाधारणत्वात्",
+      "transliteration": "kṛtārthaṃ prati naṣṭam apy anaṣṭaṃ tad-anya-sādhāraṇatvāt",
+      "translation": "Although the seen ceases to exist for one whose purpose has been accomplished, it does not cease to exist altogether, since it is common to others.",
+      "explanation": "**Literal Meaning:** Although the seen ceases to exist for one whose purpose is accomplished (kritartha), it does not cease for others, being common to all (anya-sadharanatvat).\n\n**Deeper Intent:** When the yogi achieves kaivalya, the world no longer binds — drishya loses its grip for that Seer. Yet the world continues for others still in samyoga. Satchidananda: liberation is individual, not collective destruction of nature. The enlightened still walk in the world; it simply no longer deludes them. This counters the misconception that yoga requires world-rejection.\n\n**Practical Application:** Do not wait for circumstances to change before practicing. The world will always be the world. Your task is to change the seer's relationship to it. Others may remain caught in the play; your freedom does not depend on their awakening.\n\n**Contemplative Insight:** Liberation is like waking from a dream — the dream ends for you, yet others may still sleep.",
+      "audio": null
+    },
+    {
+      "number": 23,
+      "sanskrit": "स्वस्वामिशक्त्योः स्वरूपोपलब्धिहेतुः संयोगः",
+      "transliteration": "sva-svāmi-śaktyoḥ svarūpa-upalabdhi-hetuḥ saṃyogaḥ",
+      "translation": "The union of the owner and the owned causes the realization of the nature of both the powers.",
+      "explanation": "**Literal Meaning:** The union (samyoga) of the powers of the owned (drishya) and the owner (drashta) exists for the purpose of the Seer realizing its own nature (svarupa-upalabdhi).\n\n**Deeper Intent:** Paradoxically, the very bond that causes suffering also enables liberation — through experience, the Seer comes to know itself as distinct from the seen. Satchidananda: nature is the mirror in which consciousness discovers it is not the reflection. Samyoga is both the problem (when maintained through avidya) and the pedagogical path (when transcended through viveka).\n\n**Practical Application:** Honor experience as teacher. Every identification that caused pain pointed, indirectly, toward the Seer. Gratitude for the curriculum — not for suffering itself but for what it reveals — accelerates liberation.\n\n**Contemplative Insight:** The knot of bondage and the key of freedom are the same experience, seen differently.",
+      "audio": null
+    },
+    {
+      "number": 24,
+      "sanskrit": "तस्य हेतुरविद्या",
+      "transliteration": "tasya hetur avidyā",
+      "translation": "The cause of this union is ignorance.",
+      "explanation": "**Literal Meaning:** The cause (hetu) of this union is ignorance (avidya).\n\n**Deeper Intent:** In three words, Patanjali locates the entire problem. Not the world, not the body, not even the mind — but ignorance alone binds Seer to seen. Satchidananda: remove avidya and samyoga dissolves of itself, like darkness vanishing when light enters. This is why knowledge — viveka-khyati — is the prescribed remedy rather than escape or suppression.\n\n**Practical Application:** Direct practice toward ignorance, not merely symptoms. Ethics reduce klesha activity; meditation burns impressions; but the core work is discerning Self from not-Self. Ask daily: 'Where am I confused about what I truly am?'\n\n**Contemplative Insight:** Solve the cause, and the effect releases automatically. Avidya is the only jailer.",
+      "audio": null
+    },
+    {
+      "number": 25,
+      "sanskrit": "तदभावात्संयोगाभावो हानं तद्दृशेः कैवल्यम्",
+      "transliteration": "tad-abhāvāt saṃyoga-abhāvo hānaṃ tad-dṛśeḥ kaivalyam",
+      "translation": "The disappearance of ignorance brings about the disappearance of union. This is the absolute freedom of the Seer.",
+      "explanation": "**Literal Meaning:** From the absence (abhava) of ignorance comes the absence of union — that is the liberation (hanam) of the Seer, which is kaivalya (absolute independence).\n\n**Deeper Intent:** Kaivalya is the Seer standing in its own nature, no longer mixed with drishya. Satchidananda describes this as absolute freedom — not freedom to do anything, but freedom from the illusion of being the seen. Hanam means abandonment of the false union, not destruction of the world. When avidya vanishes, what remains is pure awareness knowing itself.\n\n**Practical Application:** While full kaivalya may be distant, taste moments of independence — gaps in identification during meditation or flow states. Nurture these glimpses through consistent practice. Kaivalya is not acquired but revealed when obscurations drop.\n\n**Contemplative Insight:** Liberation is not becoming something new but ceasing to be what you never were.",
+      "audio": null
+    },
+    {
+      "number": 26,
+      "sanskrit": "विवेकख्यातिरविप्लवा हानोपायः",
+      "transliteration": "viveka-khyātir aviplavā hāna-upāyaḥ",
+      "translation": "Unceasing discriminative discernment is the means to liberation.",
+      "explanation": "**Literal Meaning:** Unwavering (aviplava) discriminative discernment (viveka-khyati) is the means (upaya) to that abandonment (hana).\n\n**Deeper Intent:** Viveka-khyati is continuous, unbroken knowing of the difference between Purusha (consciousness) and Prakriti (nature). Satchidananda: not occasional insight but stable wisdom that does not flicker under stress. This is the intellectual-spiritual backbone of the path — sharper than faith alone, warmer than mere analysis. The eight limbs exist to stabilize this discernment.\n\n**Practical Application:** Practice viveka in small moments: 'This anger is prakriti; the one who sees it is purusha.' Build a daily mantra of discrimination. When absorption deepens, viveka becomes not thought but direct perception — until it never wavers.\n\n**Contemplative Insight:** Discrimination is the sword that cuts the knot of ignorance. Keep it sharp through study, ethics, and meditation.",
+      "audio": null
+    },
+    {
+      "number": 27,
+      "sanskrit": "तस्य सप्तधा प्रान्तभूमिः प्रज्ञा",
+      "transliteration": "tasya saptadhā prānta-bhūmiḥ prajñā",
+      "translation": "One's wisdom in the final stages is sevenfold.",
+      "explanation": "**Literal Meaning:** For one who achieves this, wisdom (prajna) in the final stages (pranta-bhumih) is sevenfold (saptadha).\n\n**Deeper Intent:** Patanjali hints at the stages culminating in kaivalya — sevenfold wisdom at the frontier of realization. Commentators (including Satchidananda's tradition) detail seven insights: knowing what to reject, what to accept, what to cultivate, etc., until even discrimination itself is transcended in final release. The sutra assures practitioners that viveka matures through discernible stages — liberation is not random but progressive.\n\n**Practical Application:** Do not expect instant completion. Trust progressive clarity — each stage of practice reveals what was previously invisible. Study commentaries on the seven stages to recognize where you are and what comes next.\n\n**Contemplative Insight:** The path has landmarks. Sevenfold prajna is the final ascent before the summit of kaivalya.",
+      "audio": null
+    },
+    {
+      "number": 28,
+      "sanskrit": "योगाङ्गानुष्ठानादशुद्धिक्षये ज्ञानदीप्तिराविवेकख्यातेः",
+      "transliteration": "yoga-aṅga-anuṣṭhānād aśuddhi-kṣaye jñāna-dīptir āviveka-khyāteḥ",
+      "translation": "By the practice of the limbs of Yoga, the impurities dwindle away and the light of wisdom dawns, leading to discriminative discernment.",
+      "explanation": "**Literal Meaning:** By practice of the limbs of Yoga (yoga-anga-anushthanad), impurities dwindle (ashuddhi-kshaye) and the light of wisdom dawns (jnana-diptih), leading to discriminative discernment (viveka-khyati).\n\n**Deeper Intent:** This sutra launches the eight-limb system — ashtanga yoga in Patanjali's original sense. Anushthana means devoted, consistent practice of all limbs together, not picking favorites. Ashuddhi-kshaya is the burning of mental impurities that cloud perception. Jnana-dipti is the dawn of inner light — not book knowledge but luminous clarity. Satchidananda insists this is experiential: practitioners report growing ethical ease, bodily stability, and mental brightness as limbs integrate. The limbs are one organism; ethics support posture, posture supports breath, breath supports withdrawal, withdrawal supports meditation.\n\n**Practical Application:** Audit your practice: Are all limbs represented? If you meditate without yama, impurities remain; if you do asana without pranayama, the mind stays restless. Build a balanced weekly schedule touching ethics, posture, breath, and meditation. Measure progress by clarity, not flexibility.\n\n**Contemplative Insight:** The eight limbs are not a ladder but a wheel — each spoke strengthens the whole. Impurities dwindle not by fighting but by living the complete path.",
+      "audio": null,
+      "keyCommentary": "The eight limbs begin here. Patanjali promises that consistent practice of all limbs burns away impurities (ashuddhi) and ignites the light of wisdom. This is not metaphor — practitioners report growing clarity as ethics, posture, and breath work deepen together."
+    },
+    {
+      "number": 29,
+      "sanskrit": "यमनियमासनप्राणायामप्रत्याहारधारणाध्यानसमाधयोऽष्टावङ्गानि",
+      "transliteration": "yama-niyama-āsana-prāṇāyāma-pratyāhāra-dhāraṇā-dhyāna-samādhayo 'ṣṭau aṅgāni",
+      "translation": "The eight limbs of Yoga are: Yama, Niyama, Asana, Pranayama, Pratyahara, Dharana, Dhyana and Samadhi.",
+      "explanation": "**Literal Meaning:** The eight limbs (ashtau angani) are: Yama, Niyama, Asana, Pranayama, Pratyahara, Dharana, Dhyana, and Samadhi.\n\n**Deeper Intent:** Patanjali names the complete roadmap. The first five — yama through pratyahara — are bahiranga (external), preparing body and mind. The last three — dharana, dhyana, samadhi — are antaranga (internal), pure meditation culminating in absorption. Satchidananda: this is Ashtanga Yoga as Patanjali defined it — not a trademark style but the integral path. Each limb has detailed sutras following; together they span ethics to ecstasy.\n\n**Practical Application:** Memorize the eight in order. Map your current practice against them and identify gaps. Study each limb sequentially as Patanjali presents them, implementing before moving on. Share the framework with students or friends — teaching clarifies understanding.\n\n**Contemplative Insight:** Eight limbs, one body of yoga. Omit any limb and the body limps toward samadhi.",
+      "audio": null,
+      "keyCommentary": "The eight limbs in order: Yama (restraints), Niyama (observances), Asana (posture), Pranayama (breath), Pratyahara (sense withdrawal), Dharana (concentration), Dhyana (meditation), Samadhi (absorption). The first five are bahiranga (external); the last three are antaranga (internal). Together they form Ashtanga Yoga — the complete path."
+    },
+    {
+      "number": 30,
+      "sanskrit": "अहिंसासत्यास्तेयब्रह्मचर्यापरिग्रहा यमाः",
+      "transliteration": "ahiṃsā-satyā-asteya-brahmacarya-aparigrahā yamāḥ",
+      "translation": "Yama consists of non-violence, truthfulness, non-stealing, continence and non-greed.",
+      "explanation": "**Literal Meaning:** Yama consists of ahimsa (non-violence), satya (truthfulness), asteya (non-stealing), brahmacharya (continence), and aparigraha (non-greed).\n\n**Deeper Intent:** The five restraints govern relationship with the world — how we treat others and interact with society. Satchidananda: yamas are not imposed rules but natural expressions of a purified mind. Ahimsa is foundation — harm none in thought, word, or deed. Satya is truth aligned with ahimsa. Asteya is not taking what is not freely given — including time and attention. Brahmacharya is moderation, especially conservation of vital energy. Aparigraha is non-hoarding — material and emotional.\n\n**Practical Application:** Take one yama per month for deep practice. Start with ahimsa: track violent thoughts, harsh speech, and harmful actions. Progress to satya: notice white lies and self-deception. Brahmacharya: observe where energy is dissipated. Let yamas be living experiments, not abstract ideals.\n\n**Contemplative Insight:** Yama is yoga's foundation. A mind that harms, lies, or steals cannot sit still in truth.",
+      "audio": null,
+      "keyCommentary": "The five yamas: Ahimsa (non-violence), Satya (truthfulness), Asteya (non-stealing), Brahmacharya (continence/moderation), Aparigraha (non-greed). Start with ahimsa — if you harm none, the others follow more naturally."
+    },
+    {
+      "number": 31,
+      "sanskrit": "जातिदेशकालसमयानवच्छिन्नाः सार्वभौमा महाव्रतम्",
+      "transliteration": "jāti-deśa-kāla-samaya-anavacchinnāḥ sārvabhauma mahāvratam",
+      "translation": "These great vows are universal, not limited by class, place, time or circumstance.",
+      "explanation": "**Literal Meaning:** These great vows (mahavrata) are universal (sarva-bhauma), not limited by class, place, time, or circumstance (jati-desha-kala-samaya).\n\n**Deeper Intent:** The yamas are absolute — not relative ethics that shift with context. Satchidananda is emphatic: one cannot be non-violent at home but violent at work, or truthful with friends but deceitful in business. Mahavrata means great vow — the seriousness of a monastic pledge applied to all sincere yogis. This universality distinguishes yoga ethics from cultural customs.\n\n**Practical Application:** Examine where you make exceptions: 'I can gossip here but not there.' 'Small thefts don't count.' Close these gaps. The mahavrata is binary — either established or not — though establishment deepens over a lifetime. Commit to one yama as non-negotiable everywhere.\n\n**Contemplative Insight:** Relative ethics maintain the ego's convenience. Universal vows dismantle it.",
+      "audio": null,
+      "keyCommentary": "These are mahavrata — great vows. They are not relative ethics but universal principles. A serious yogi does not say 'I can lie in business but not at home.' The vows apply everywhere."
+    },
+    {
+      "number": 32,
+      "sanskrit": "शौचसंतोषतपःस्वाध्यायेश्वरप्रणिधानानि नियमाः",
+      "transliteration": "śauca-santoṣa-tapaḥ-svādhyāya-īśvara-praṇidhānāni niyamāḥ",
+      "translation": "Niyama consists of purity, contentment, austerity, study of scriptures and worship of God.",
+      "explanation": "**Literal Meaning:** Niyama consists of shaucha (purity), santosha (contentment), tapas (austerity), svadhyaya (study of scriptures), and ishvara pranidhana (worship of God).\n\n**Deeper Intent:** Where yama governs outer relationship, niyama governs inner life. Shaucha: cleanliness of body, mind, and environment. Santosha: contentment with what is, without laziness. Tapas: disciplined heat of practice. Svadhyaya: sacred study and mantra. Ishvara pranidhana: surrender to the Divine. Satchidananda notes the echo of Kriya Yoga — tapas, svadhyaya, and ishvara pranidhana appear in both, linking active and observance dimensions.\n\n**Practical Application:** Build niyama into routine: morning purification (shower, simple space), gratitude practice (santosha), one daily discipline (tapas), scripture reading (svadhyaya), and evening surrender prayer. Niyamas are private — no audience required.\n\n**Contemplative Insight:** Yama harmonizes you with the world; niyama harmonizes you with yourself. Both are needed before the body can sit still.",
+      "audio": null,
+      "keyCommentary": "The five niyamas: Shaucha (purity), Santosha (contentment), Tapas (austerity), Svadhyaya (self-study), Ishvara pranidhana (surrender to God). Where yamas govern our relationship with the world, niyamas govern our inner life."
+    },
+    {
+      "number": 33,
+      "sanskrit": "वितर्कबाधने प्रतिपक्षभावनम्",
+      "transliteration": "vitarka-bādhane pratipakṣa-bhāvanam",
+      "translation": "When disturbed by negative thoughts, opposite thoughts should be brought in.",
+      "explanation": "**Literal Meaning:** When disturbed by negative thoughts (vitarka-badha), cultivate opposite thoughts (pratipaksha-bhavana).\n\n**Deeper Intent:** Patanjali offers a practical cognitive tool predating modern psychology by millennia. Vitarka here means harmful discursive thinking — not all thought, but the kind that leads to violence, falsehood, or harm. Pratipaksha bhavana: when hatred arises, contemplate love; when greed arises, contemplate generosity. Satchidananda: this is not suppression but replacement — filling the mind with the opposite quality until the negative loses force.\n\n**Practical Application:** When a harmful thought arises, immediately pivot: 'This person is also suffering' (for anger); 'What is the kind truth here?' (for deceit). Keep a list of opposite thoughts for your common vitarkas. Practice until the pivot becomes automatic.\n\n**Contemplative Insight:** The mind cannot hold opposite thoughts with equal force. Choose the thought that leads to peace.",
+      "audio": null
+    },
+    {
+      "number": 34,
+      "sanskrit": "वितर्का हिंसादयः कृतकारितानुमोदिता लोभक्रोधमोहपूर्वका मृदुमध्याधिमात्रा दुःखाज्ञानानन्तफला इति प्रतिपक्षभावनम्",
+      "transliteration": "vitarkā hiṃsādayaḥ kṛta-kārita-anumoditā lobha-krodha-moha-pūrvakā mṛdu-madhya-adhimātrā duḥkha-ajñāna-ananta-phalā iti pratipakṣa-bhāvanam",
+      "translation": "When negative thoughts or acts such as violence are done, caused to be done, or even approved of — whether arising from greed, anger or delusion, and whether mild, moderate or intense — they result in endless misery and ignorance. Reflecting thus, cultivate opposite thoughts.",
+      "explanation": "**Literal Meaning:** Negative thoughts of violence and the like — whether done, caused, or approved; whether preceded by greed, anger, or delusion; whether mild, moderate, or intense — result in endless misery and ignorance. Reflecting thus, cultivate opposite thoughts.\n\n**Deeper Intent:** Patanjali's thoroughness is striking: harm binds whether you act, instigate, or condone; whether motivated by lobha (greed), krodha (anger), or moha (delusion); whether small or great. The fruit is duhkha and avidya without end. Satchidananda: this includes violent entertainment, harsh gossip, and silent approval of injustice. Pratipaksha bhavana follows this recognition — understanding consequences motivates opposite cultivation.\n\n**Practical Application:** Audit three domains: What harm do I do directly? What do I cause others to do? What do I silently approve (media, conversations, policies)? For each, apply pratipaksha. Reduce exposure to violence in entertainment — it seeds vitarka.\n\n**Contemplative Insight:** No harm is trivial when planted in the karma-ashaya. Opposite thoughts are not naive optimism but karmic hygiene.",
+      "audio": null
+    },
+    {
+      "number": 35,
+      "sanskrit": "अहिंसाप्रतिष्ठायां तत्सन्निधौ वैरत्यागः",
+      "transliteration": "ahiṃsā-pratiṣṭhāyāṃ tat-sannidhau vaira-tyāgaḥ",
+      "translation": "In the presence of one firmly established in non-violence, hostility ceases.",
+      "explanation": "**Literal Meaning:** When one is established in non-violence (ahimsa-pratishthayam), hostility ceases (vairatyagah) in one's presence (tat-sannidhau).\n\n**Deeper Intent:** Perfect ahimsa radiates peace — Satchidananda recounts traditional examples of wild animals calming near saints, but emphasizes the minimum practical fruit: one's own hostility ceases, and others often respond with reduced aggression. Pratishthaya means firmly rooted — not occasional kindness but stable non-violence in thought, word, and deed.\n\n**Practical Application:** Before difficult conversations, establish ahimsa internally: 'I will not harm with word or thought.' Notice how others' hostility softens when you refuse to mirror it. Measure ahimsa by whether hostility decreases in your environment.\n\n**Contemplative Insight:** Peace is not passive — it is the active absence of violence so complete that conflict finds no foothold.",
+      "audio": null
+    },
+    {
+      "number": 36,
+      "sanskrit": "सत्यप्रतिष्ठायां क्रियाफलाश्रयत्वम्",
+      "transliteration": "satya-pratiṣṭhāyāṃ kriyā-phala-āśrayatvam",
+      "translation": "When one is established in truthfulness, actions and their fruits depend upon him.",
+      "explanation": "**Literal Meaning:** When established in truthfulness (satya-pratishthayam), actions and their fruits depend upon the yogi (kriya-phala-ashrayatvam).\n\n**Deeper Intent:** Deep satya gives words and actions extraordinary power — what the yogi declares tends to manifest because speech aligns with reality without distortion. Satchidananda: this siddhi (power) arises naturally from truth, not as magic but as coherence between inner and outer. False speech scatters energy; truthful speech concentrates it.\n\n**Practical Application:** Speak only what is true, kind, and necessary. Before promising, ask: can I fulfill this? Notice how careless speech creates chaos and precise speech creates trust. Satya includes being truthful with yourself about motives.\n\n**Contemplative Insight:** When word and reality align, will flows unblocked. Truth is power, not constraint.",
+      "audio": null
+    },
+    {
+      "number": 37,
+      "sanskrit": "अस्तेयप्रतिष्ठायां सर्वरत्नोपस्थानम्",
+      "transliteration": "asteya-pratiṣṭhāyāṃ sarva-ratna-upasthānam",
+      "translation": "When non-stealing is firmly established, all jewels present themselves.",
+      "explanation": "**Literal Meaning:** When non-stealing is firmly established (asteya-pratishthayam), all jewels present themselves (sarva-ratna-upasthanam).\n\n**Deeper Intent:** Asteya means not taking what is not given — material goods, credit, time, or ideas. Satchidananda interprets the fruit symbolically: when grasping ceases, abundance appears — not necessarily literal gems but resources, opportunities, and richness of life. Non-stealing includes feeling deprived of what others have.\n\n**Practical Application:** Practice asteya with attention: arrive on time (don't steal time), acknowledge sources (don't steal credit), feel sufficient (don't steal joy by envy). Contentment and asteya work together — when you stop taking, you start receiving.\n\n**Contemplative Insight:** The universe offers plenty to open hands. Closed fists cannot receive jewels.",
+      "audio": null
+    },
+    {
+      "number": 38,
+      "sanskrit": "ब्रह्मचर्यप्रतिष्ठायां वीर्यलाभः",
+      "transliteration": "brahmacarya-pratiṣṭhāyāṃ vīrya-lābhaḥ",
+      "translation": "When continence is firmly established, vigor is gained.",
+      "explanation": "**Literal Meaning:** When continence is firmly established (brahmacharya-pratishthayam), vigor is gained (virya-labhah).\n\n**Deeper Intent:** Brahmacharya is conservation and wise use of vital energy (virya) — traditionally including sexual moderation but extending to all dissipation of life-force. Satchidananda: stored energy becomes available for spiritual practice, clarity, and physical vitality. Scattered energy produces restlessness; conserved energy fuels samadhi.\n\n**Practical Application:** Identify where virya leaks — excessive screen time, gossip, overeating, sexual indulgence, or frantic multitasking. Choose one area for brahmacharya this month. Notice increased energy for meditation and service.\n\n**Contemplative Insight:** Vitality is finite daily currency. Brahmacharya is wise investment, not repression.",
+      "audio": null
+    },
+    {
+      "number": 39,
+      "sanskrit": "अपरिग्रहस्थैर्ये जन्मकथान्तसंबोधः",
+      "transliteration": "aparigraha-sthairye janma-kathānta-saṃbodhaḥ",
+      "translation": "When non-greed is confirmed, a knowledge of the how and why of existence comes.",
+      "explanation": "**Literal Meaning:** When non-greed is confirmed (aparigraha-sthairye), knowledge of the how and why of existence arises (janma-kathanta-sambodhah).\n\n**Deeper Intent:** Aparigraha — non-grasping, non-hoarding — when stable, brings intuitive understanding of life's origin and purpose. Satchidananda: clinging blocks insight; simplicity opens it. Letting go of the need to accumulate (possessions, experiences, identities) creates space for wisdom to arise unbidden.\n\n**Practical Application:** Declutter one area of life — closet, calendar, or commitments. Notice what insights emerge when grasping relaxes. Ask before acquiring: 'Do I need this, or is greed speaking?'\n\n**Contemplative Insight:** Greed fills the cup; wisdom requires empty space.",
+      "audio": null
+    },
+    {
+      "number": 40,
+      "sanskrit": "शौचात्स्वाङ्गजुगुप्सा परैरसंसर्गः",
+      "transliteration": "śaucāt sva-aṅga-jugupsā parair asaṃsargaḥ",
+      "translation": "By purification arises disgust for one's own body and disinclination to come into bodily contact with others.",
+      "explanation": "**Literal Meaning:** From purity (shaucha) arises disgust for one's own body (sva-anga-jugupsa) and disinclination for contact with others' bodies (parair asamsargah).\n\n**Deeper Intent:** Satchidananda clarifies: this is not hatred of the body but healthy detachment — seeing the body as instrument rather than identity. Jugupsa means distaste for impurities, not revulsion at life. As inner purity deepens, attachment to physical form naturally loosens; excessive bodily contact without purpose feels unnecessary.\n\n**Practical Application:** Practice shaucha: clean body, clean diet, clean environment, clean thoughts. Observe whether attachment to appearance softens. Honor the body as temple while knowing you are not the temple.\n\n**Contemplative Insight:** Purity reveals the body's true role — vehicle for the Seer, not the Seer itself.",
+      "audio": null
+    },
+    {
+      "number": 41,
+      "sanskrit": "सत्त्वशुद्धिसौमनस्यैकाग्र्येन्द्रियजयात्मदर्शनयोग्यत्वानि च",
+      "transliteration": "sattva-śuddhi saumanasya ekāgratā indriya-jaya ātma-darśana-yogyatvāni ca",
+      "translation": "From purity arises also cheerfulness, one-pointedness, mastery over the senses and fitness for Self-realization.",
+      "explanation": "**Literal Meaning:** From purity also arise cheerfulness (saumanasya), one-pointedness (ekagrata), mastery over the senses (indriya-jaya), and fitness for Self-realization (atma-darshana-yogyata).\n\n**Deeper Intent:** Shaucha's positive fruits: a bright, clear mind (saumanasya), concentrated attention (ekagrata), senses no longer ruling consciousness (indriya-jaya), and readiness to behold the Self (atma-darshana-yogyata). Satchidananda: these are sequential gifts — purity clears the channel, and higher capacities follow naturally.\n\n**Practical Application:** Track shaucha's effects: as diet and environment simplify, notice mood, focus, and sensory control improving. Use these signs as motivation to maintain purity — the fruits confirm the practice.\n\n**Contemplative Insight:** A clean mirror reflects clearly. Shaucha polishes the mirror of mind.",
+      "audio": null
+    },
+    {
+      "number": 42,
+      "sanskrit": "सन्तोषादनुत्तमसुखलाभः",
+      "transliteration": "santoṣāt anuttama-sukha-lābhaḥ",
+      "translation": "From contentment unsurpassed happiness is gained.",
+      "explanation": "**Literal Meaning:** From contentment (santosha) unsurpassed happiness (anuttama-sukha) is gained.\n\n**Deeper Intent:** Santosha is active appreciation of what is — not passive resignation or complacency. Satchidananda: this happiness exceeds pleasure from gain because it does not depend on external conditions. It is the joy of enough — independent of more.\n\n**Practical Application:** Daily list three things that are sufficient as they are. When dissatisfaction arises, ask: 'What am I refusing to accept?' Practice santosha before seeking change — change from contentment is wise; change from restlessness often repeats patterns.\n\n**Contemplative Insight:** The happiest yogi wants nothing added to this moment. That wanting-nothing is anuttama-sukha.",
+      "audio": null
+    },
+    {
+      "number": 43,
+      "sanskrit": "कायेन्द्रियसिद्धिरशुद्धिक्षयात्तपसः",
+      "transliteration": "kāya-indriya-siddhiḥ aśuddhi-kṣayāt tapasaḥ",
+      "translation": "By austerity, impurities are destroyed and occult powers arise in the body and senses.",
+      "explanation": "**Literal Meaning:** By austerity (tapas), impurities are destroyed and perfection of body and senses arises (kaya-indriya-siddhih ashuddhi-kshayat).\n\n**Deeper Intent:** Tapas generates heat that burns ashuddhi — the same impurities mentioned in sutra 28. Siddhi here means perfection or accomplishment, not necessarily supernatural powers — though Satchidananda acknowledges occult capacities may arise. The primary fruit is a body and senses fit for yoga rather than obstructing it.\n\n**Practical Application:** Choose tapas appropriate to your capacity — fasting, silence, cold shower, or rigorous practice schedule. Avoid extremes that breed ego. Notice impurities burning as discipline stabilizes.\n\n**Contemplative Insight:** Tapas is the fire that cooks the raw personality into something digestible by the divine.",
+      "audio": null
+    },
+    {
+      "number": 44,
+      "sanskrit": "स्वाध्यायादिष्टदेवतासंप्रयोगः",
+      "transliteration": "svādhyāyāt iṣṭa-devatā-samprayogaḥ",
+      "translation": "By self-study comes communion with the desired deity.",
+      "explanation": "**Literal Meaning:** By self-study (svadhyaya) comes communion with the desired deity (ishta-devata-samprayogah).\n\n**Deeper Intent:** Svadhyaya — repetition of mantra and study of sacred texts — creates connection (samprayoga) with one's chosen form of the Divine (ishta-devata). Satchidananda: this is not imagination but real inner communion that develops over years of sincere practice.\n\n**Practical Application:** Establish daily svadhyaya: read scripture aloud, chant mantra with attention to meaning. Feel the presence of your ishta-devata not as external reward but as inner resonance awakened by sound and study.\n\n**Contemplative Insight:** The word is a bridge. Svadhyaya walks the yogi across to the divine beloved.",
+      "audio": null
+    },
+    {
+      "number": 45,
+      "sanskrit": "समाधिसिद्धिरीश्वरप्रणिधानात्",
+      "transliteration": "samādhi-siddhiḥ īśvara-praṇidhānāt",
+      "translation": "By total surrender to God, samadhi is attained.",
+      "explanation": "**Literal Meaning:** By total surrender to God (ishvara pranidhana), samadhi is attained (samadhi-siddhih).\n\n**Deeper Intent:** Ishvara pranidhana — the crown of niyama — is both practice and goal. Surrender of ego, fruits, and separate will opens the door to samadhi. Satchidananda: this is not passivity but active trust — doing one's duty while releasing ownership of results.\n\n**Practical Application:** Begin and end each practice with surrender: 'I offer this to the Divine.' When ego clings to outcomes, repeat the mantra of release. Ishvara pranidhana is the shortcut when will exhausts itself.\n\n**Contemplative Insight:** Samadhi is not seized by effort but received through surrender. The ego cannot meditate its way into what only grace completes.",
+      "audio": null
+    },
+    {
+      "number": 46,
+      "sanskrit": "स्थिरसुखमासनम्",
+      "transliteration": "sthira-sukham āsanam",
+      "translation": "Asana is a steady, comfortable posture.",
+      "explanation": "**Literal Meaning:** Asana is a steady (sthira), comfortable (sukham) posture.\n\n**Deeper Intent:** Patanjali's entire definition of posture in two words — revolutionary in its simplicity. Sthira: stable, unmoving, grounded. Sukham: easeful, pleasant, breathable. Satchidananda: if you cannot breathe easily or sit still, it is preparation for asana, not asana itself. Modern yoga often pursues complexity; Patanjali pursues stillness for meditation.\n\n**Practical Application:** Find a seated posture that is truly sthira and sukham — hips elevated if needed, spine natural, face soft. Hold for meditation duration without fidgeting. Release ambitious poses until this foundation is solid.\n\n**Contemplative Insight:** The perfect asana is not impressive but invisible — a body so settled that consciousness forgets it.",
+      "audio": null,
+      "keyCommentary": "Two words define all of yoga posture practice: sthira (steady) and sukha (comfortable). If you cannot breathe easily or sit still in a pose, it is not asana in Patanjali's sense — it is preparation for asana."
+    },
+    {
+      "number": 47,
+      "sanskrit": "प्रयत्नशैथिल्यानन्तसमापत्तिभ्याम्",
+      "transliteration": "prayatna-śaithilya-ananta-samāpattibhyām",
+      "translation": "By relaxation of effort and meditation on the infinite, asana is perfected.",
+      "explanation": "**Literal Meaning:** Asana is perfected by relaxation of effort (prayatna-shaithilya) and meditation on the infinite (ananta-samapattibhyam).\n\n**Deeper Intent:** Two keys: ease unnecessary muscular tension, and expand awareness toward boundlessness (ananta — often associated with the cosmic serpent supporting the universe). Satchidananda applies this on and off the mat: effort plus expansiveness. Gripping creates rigidity; surrender plus infinite awareness creates perfect posture.\n\n**Practical Application:** In posture, scan for hidden effort — jaw, shoulders, belly — and release. Simultaneously soften attention outward toward spaciousness. In life, apply prayatna-shaithilya to striving and ananta to petty concerns.\n\n**Contemplative Insight:** Effort holds the pose; release perfects it. The infinite is the secret ingredient of ease.",
+      "audio": null,
+      "keyCommentary": "Perfection comes from two practices: relaxing unnecessary effort (prayatna shaithilya) and meditating on the infinite (ananta samapattibhya). This applies on the mat and in life — ease plus expansiveness."
+    },
+    {
+      "number": 48,
+      "sanskrit": "ततो द्वन्द्वानभिघातः",
+      "transliteration": "tataḥ dvandva-anabhighataḥ",
+      "translation": "From that, one is not disturbed by the dualities.",
+      "explanation": "**Literal Meaning:** From that perfection of asana, one is not disturbed by the dualities (dvandva-anabhighatah).\n\n**Deeper Intent:** Dvandvas — pairs of opposites: heat/cold, praise/blame, success/failure, pleasure/pain — lose power to destabilize the mind when the body is established in sthira-sukham. Satchidananda: physical equilibrium mirrors and supports mental equanimity.\n\n**Practical Application:** Test asana mastery not by pose difficulty but by equanimity: stay steady when uncomfortable or praised. Practice sitting through minor discomforts without reaction — the body learns, the mind follows.\n\n**Contemplative Insight:** When the body stops swinging, the mind finds its center. Dvandvas are weather; asana is anchor.",
+      "audio": null
+    },
+    {
+      "number": 49,
+      "sanskrit": "तस्मिन् सति श्वासप्रश्वासयोर्गतिविच्छेदः प्राणायामः",
+      "transliteration": "tasmin sati śvāsa-praśvāsayor gati-vicchedaḥ prāṇāyāmaḥ",
+      "translation": "When that is accomplished, pranayama is the regulation of the incoming and outgoing breath.",
+      "explanation": "**Literal Meaning:** When that is accomplished (tasmin sati), pranayama is regulation of the incoming and outgoing breath (shvasa-prashvasayor gati-vicchedah).\n\n**Deeper Intent:** Pranayama follows established asana — sequence matters. Viccheda means cutting off or regulating the flow of inhalation and exhalation. Satchidananda: prana is life force; ayama is extension or control. Breath is the bridge between body (bahiranga) and mind (antaranga) — regulate breath and mind follows.\n\n**Practical Application:** After stable seated posture, begin simple breath regulation: equal inhale and exhale, gradually extending length. Do not force retention until base is comfortable. Practice at same time daily after asana.\n\n**Contemplative Insight:** Breath is the chariot between body and mind. Pranayama holds the reins.",
+      "audio": null,
+      "keyCommentary": "Pranayama literally means extension of prana (life force). It begins only after asana is established. The breath is the bridge between body and mind — regulate it, and the mind follows."
+    },
+    {
+      "number": 50,
+      "sanskrit": "बाह्याभ्यन्तरस्तम्भवृत्तिदेशकालसङ्ख्याभिः परिदृष्टो दीर्घसूक्ष्मः",
+      "transliteration": "bāhya-ābhyantara-stambha-vṛtti-deśa-kāla-saṅkhyābhiḥ paridṛṣṭo dīrgha-sūkṣmaḥ",
+      "translation": "Pranayama has external, internal and restrained modifications, observed according to place, time and number, becoming long and subtle.",
+      "explanation": "**Literal Meaning:** Pranayama has external (bahya), internal (abhyantara), and restrained (stambha) modifications, observed according to place, time, and number (desha-kala-sankhyabhih), becoming long and subtle (dirgha-sukshmah).\n\n**Deeper Intent:** Three phases of breath practice: exhale retention, inhale retention, and suspension — measured by location in body, duration, and count of cycles. Progress means breath grows longer and finer (dirgha-sukshma). Satchidananda: this is systematic training, not random holding of breath.\n\n**Practical Application:** Learn pranayama from a qualified teacher. Track ratio (e.g., 1:4:2:1 inhale-retain-exhale-retain) and gradually extend. Quality — subtlety — matters more than extreme retention.\n\n**Contemplative Insight:** The breath that was gross becomes threadlike. Subtle breath, subtle mind.",
+      "audio": null
+    },
+    {
+      "number": 51,
+      "sanskrit": "बाह्याभ्यन्तरविषयाक्षेपी चतुर्थः",
+      "transliteration": "bāhya-ābhyantara-viṣayākṣepī caturthaḥ",
+      "translation": "The fourth pranayama transcends the internal and external objects.",
+      "explanation": "**Literal Meaning:** The fourth pranayama transcends (akshepi) internal and external objects.\n\n**Deeper Intent:** Beyond the three measured practices lies a fourth — spontaneous suspension where breath stops without effort and technique dissolves. Satchidananda: this is not the goal of retention exercises but their culmination — pranayama transcending itself.\n\n**Practical Application:** Do not chase kevala kumbhaka (automatic retention) forcibly. When it arises naturally in deep practice, observe without excitement. Fourth pranayama is gift, not achievement.\n\n**Contemplative Insight:** At the peak, method falls away. The fourth pranayama breathes the yogi.",
+      "audio": null
+    },
+    {
+      "number": 52,
+      "sanskrit": "ततः क्षीयते प्रकाशावरणम्",
+      "transliteration": "tataḥ kṣīyate prakāśa-āvaraṇam",
+      "translation": "From that, the covering of the inner light is destroyed.",
+      "explanation": "**Literal Meaning:** From that, the covering of the inner light is destroyed (kshiyate prakasha-avarana).\n\n**Deeper Intent:** Prakasha is the light of consciousness; avarana is the veil — kleshas, karma, and rajas-tamas. Pranayama thins this veil until inner luminosity shines through. Satchidananda: practitioners often report clarity and brightness after breath work — this is not metaphor.\n\n**Practical Application:** After pranayama, sit briefly in silence and notice inner brightness. Protect this clarity — avoid immediate stimulation. Regular practice accumulates — the veil thins session by session.\n\n**Contemplative Insight:** Light was always there. Pranayama removes what hid it.",
+      "audio": null
+    },
+    {
+      "number": 53,
+      "sanskrit": "धारणासु च योग्यता मनसः",
+      "transliteration": "dhāraṇāsu ca yogyatā manasaḥ",
+      "translation": "The mind becomes fit for concentration.",
+      "explanation": "**Literal Meaning:** Also from that, the mind becomes fit for concentration (dharana-yogyata manasah).\n\n**Deeper Intent:** The mind prepared by asana, pranayama, and unveiled light is finally ready for dharana — one-pointed concentration, the sixth limb. Satchidananda: skipping earlier limbs produces a mind that cannot hold focus — restlessness returns.\n\n**Practical Application:** Before dharana practice, do brief asana and pranayama as preparation ritual. Notice improved concentration capacity. This sequence is Patanjali's design — honor it.\n\n**Contemplative Insight:** Concentration is not forced but invited by a mind made ready.",
+      "audio": null
+    },
+    {
+      "number": 54,
+      "sanskrit": "स्वविषयासंप्रयोगे चित्तस्य स्वरूपानुकार इवेन्द्रियाणां प्रत्याहारः",
+      "transliteration": "sva-viṣaya-asamprayoge cittasya svarūpe anukāra iva indriyāṇāṃ pratyāhāraḥ",
+      "translation": "Pratyahara is the withdrawal of the senses from their objects, following the mind as it turns inward.",
+      "explanation": "**Literal Meaning:** Pratyahara is withdrawal of the senses from their objects (sva-vishaya-asamprayoge), as the senses follow the mind's turning inward (cittasya svarupe anukara iva).\n\n**Deeper Intent:** The pivotal fifth limb — transition from external to internal yoga. When mind withdraws from objects, senses naturally follow, like bees following the queen. Satchidananda: pratyahara is not sensory deprivation but conscious redirection — the energy that flowed outward through eyes, ears, and tongue turns inward.\n\n**Practical Application:** Practice closing eyes during meditation and notice sounds without locating them. Reduce unnecessary sensory input before practice — dim lights, silence devices. During daily tasks, periodically withdraw attention from externals and feel the inner body.\n\n**Contemplative Insight:** The senses are outward-facing windows. Pratyahara closes them gently so inner light can be seen.",
+      "audio": null,
+      "keyCommentary": "Pratyahara is the pivotal limb — the transition from external practice to internal meditation. When the senses stop running toward objects, the energy turns inward. This is where true meditation becomes possible."
+    },
+    {
+      "number": 55,
+      "sanskrit": "ततः परमावश्यतेन्द्रियाणाम्",
+      "transliteration": "tataḥ parama vaśyatā indriyāṇām",
+      "translation": "From that comes supreme control over the senses.",
+      "explanation": "**Literal Meaning:** From that comes supreme mastery over the senses (parama vashyata indriyanam).\n\n**Deeper Intent:** Pratyahara's fruit: senses no longer hijack consciousness against one's will. Satchidananda: this completes the bahiranga (external) limbs — the yogi is now ready for dharana, dhyana, and samadhi of Chapter 3. Parama vashyata is not numbness but voluntary control — senses function when needed and rest when not.\n\n**Practical Application:** Test sense mastery: can you sit with an itch without scratching? Can you pass appetizing food without automatic grasping? Build capacity through pratyahara practice until senses serve rather than rule.\n\n**Contemplative Insight:** Chapter 2 ends with the senses at peace — the gateway to samyama opens in Chapter 3. The outer work is done; inner meditation begins.",
+      "audio": null,
+      "keyCommentary": "The chapter ends with sense mastery — the fruit of pratyahara. With the senses under control, the yogi is ready for the internal limbs (dharana, dhyana, samadhi) described in Chapter 3."
+    }
+  ]
+}

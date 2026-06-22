@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://yoga-sutras-guide.local/schema/sutra-chapter.json",
+  "title": "Yoga Sutras Chapter",
+  "description": "Schema for a pada (chapter) JSON file under data/sutras/",
+  "type": "object",
+  "required": ["padaId", "padaSlug", "title", "keySutras", "sutras"],
+  "properties": {
+    "padaId": { "type": "integer", "minimum": 1, "maximum": 4 },
+    "padaSlug": { "type": "string" },
+    "title": { "type": "string" },
+    "keySutras": {
+      "type": "array",
+      "items": { "type": "integer" },
+      "description": "Sutra numbers highlighted as key sutras in this chapter"
+    },
+    "sutras": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/sutra" }
+    },
+    "translationSource": {
+      "type": "string",
+      "description": "Optional credit for the English translation used in this chapter"
+    },
+    "comingSoon": { "type": "boolean" },
+    "message": { "type": "string" }
+  },
+  "definitions": {
+    "sutra": {
+      "type": "object",
+      "required": ["number", "sanskrit", "transliteration", "translation", "explanation"],
+      "properties": {
+        "number": { "type": "integer", "minimum": 1 },
+        "sanskrit": { "type": "string", "description": "Devanagari script" },
+        "transliteration": { "type": "string", "description": "IAST transliteration" },
+        "translation": { "type": "string", "description": "English translation" },
+        "explanation": { "type": "string", "description": "Plain-language explanation" },
+        "audio": {
+          "type": ["string", "null"],
+          "description": "Relative path to an audio file (e.g. audio/pada-01/sutra-01.mp3), or null when unavailable"
+        },
+        "keyCommentary": {
+          "type": "string",
+          "description": "Optional extended commentary for key sutras"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
